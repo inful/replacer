@@ -13,4 +13,4 @@ on:
 
 jobs:
   validate:
-    uses: inful/lefthooks/.github/workflows/consumer-validate.yml@v0.5.0
+    uses: inful/lefthooks/.github/workflows/consumer-validate.yml@v0.8.0
