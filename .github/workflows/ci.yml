@@ -79,7 +79,7 @@ jobs:
       - name: Run golangci-lint
         # v9 is required for golangci-lint v2.x configs (v8 only supports v1.x
         # formats). Bump in step with the local tool version.
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14
 
